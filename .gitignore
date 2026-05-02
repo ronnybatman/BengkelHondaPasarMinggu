@@ -1,0 +1,14 @@
+# Dependencies
+bengkel App/bengkel-app/node_modules/
+bengkel App/bengkel-app/.next/
+
+# Env
+bengkel App/bengkel-app/.env.local
+bengkel App/bengkel-app/.env*.local
+
+# Build
+bengkel App/bengkel-app/out/
+
+# OS
+.DS_Store
+Thumbs.db
