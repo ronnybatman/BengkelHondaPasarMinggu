@@ -1,0 +1,7 @@
+[build]
+  base    = "bengkel App/bengkel-app"
+  command = "npm run build"
+  publish = "bengkel App/bengkel-app/.next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
